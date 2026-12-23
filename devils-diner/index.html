@@ -19,9 +19,19 @@
         .recipe { display:flex; align-items:center; justify-content:space-evenly; background:#f4e4cd; padding:8% 0; color:#941f11; }
         .recipe img { width:23%; height:clamp(120px,16vw,210px); object-fit:contain; image-rendering:pixelated; }
         @media(max-width:760px){ .diner section { grid-template-columns:1fr; gap:20px; padding:28px 0; } .diner { padding-block:24px; } }
+        .diner { padding-bottom:0; }
+        .diner-project .section-large { scroll-margin-top:var(--nav-height); border-bottom:1px solid var(--gray); }
+        .diner-project article { margin-top:28px; }
+        .diner-project article h3 { margin-bottom:8px; }
+        .diner-project figure { margin:28px auto; max-width:760px; }
+        .diner-project .recipe { padding:24px 0; }
+        .diner-project figcaption { margin-top:12px; }
+        .diner-project .text-link { overflow-wrap:anywhere; max-width:100%; }
+        .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:16px; margin:24px 0 8px; }
+        .shots img { display:block; width:100%; }
     </style>
 </head>
-<body>
+<body class="project-detail diner-project">
     <nav class="site-nav" aria-label="Primary navigation">
         <div class="nav-inner">
             <a class="brand" href="../">JOY LI</a>
@@ -47,34 +57,107 @@
                 <div>
                     <p class="eyebrow"><span class="en">Team course project</span><span class="zh">团队课程项目</span> · Unity · WebGL</p>
                     <h1>Devil’s Diner!</h1>
-                    <p><span class="en">A dungeon lies just beyond the kitchen door. Venture inside for ingredients, then return to the diner to prep, grill and plate each order.</span><span class="zh">厨房门外就是地牢。你要深入地牢收集食材，再回到餐厅，按顾客的订单切菜、烧烤、装盘。</span></p>
+                    <p><span class="en">You have seven days to pay the Devil. Venture inside for ingredients, then return to the diner to prep, grill and plate each order.</span><span class="zh">你只有七天时间向魔鬼还清欠款。你要深入地牢收集食材，再回到餐厅，按顾客的订单切菜、烧烤、装盘。</span></p>
                     <a class="play" href="https://joycceeii.github.io/dingey-doubtful-date-night-in-double-december-at-dangerous-devils-diner/" target="_blank" rel="noopener"><span class="en">Play in browser ↗</span><span class="zh">在线试玩 ↗</span></a>
-                    <p><small><span class="en">Keyboard and mouse · Saves stay in this browser.</span><span class="zh">使用键盘和鼠标操作 · 存档保存在当前浏览器中。</span></small></p>
+                    <a class="text-link" style="margin-inline:12px" target="_blank" rel="noopener" href="https://joycceeii.itch.io/devils-diner"><span class="en">Download on itch.io ↗</span><span class="zh">在 itch.io 下载 ↗</span></a>
+                    <p><small><span class="en">Windows / macOS · Keyboard and mouse · Saves stay in this browser.</span><span class="zh">Windows / macOS · 使用键盘和鼠标操作 · 存档保存在当前浏览器中。</span></small></p>
+                    <div class="hero-meta"><p><b><span class="en">Role</span><span class="zh">职责</span></b><span class="en">Gameplay programming &amp; UI</span><span class="zh">玩法编程与界面</span></p><p><b><span class="en">Engine</span><span class="zh">引擎</span></b>Unity / C#</p><p><b><span class="en">Development</span><span class="zh">开发时间</span></b>2026.11 – 12</p></div>
                 </div>
                 <div class="diner-cover"><img src="../images/diner-cover.png" alt=""></div>
             </section>
-            <section>
-                <div>
-                    <p class="eyebrow"><span class="en">My work · Kitchen</span><span class="zh">我的工作 · 厨房</span></p>
-                    <h2><span class="en">From order to clean plate</span><span class="zh">从接单到洗盘</span></h2>
-                    <p><span class="en">I connected the cooking stations so players can leave the cutting board to check the grill without losing their chopping progress. I also linked orders to plating, serving and washing up, so each plate goes back into circulation.</span><span class="zh">我把厨房里的操作台串联起来。玩家切菜切到一半，可以先去照看烤架，回来后接着切。我还将订单、装盘、上菜和洗碗连在一起，让用过的盘子洗净后能再次使用。</span></p>
-                </div>
-                <figure style="margin:0">
-                    <div class="recipe"><img src="../images/grill-skewer-plain.png" alt=""> + <img src="../images/grill-sauce-bowl.png" alt=""> → <img src="../images/grill-skewer-sauced.png" alt=""></div>
-                    <figcaption><span class="en">On the grill, brushing on sauce changes the skewer’s appearance.</span><span class="zh">在烤架上刷酱后，肉串的外观会随之变化。</span></figcaption>
-                </figure>
-            </section>
-            <section>
-                <div>
-                    <h2><span class="en">Beyond the kitchen door</span><span class="zh">厨房门外</span></h2>
-                    <p><span class="en">I built the two-way doors between scenes and animated the dungeon’s spike trap. A mistimed crossing sends the player back to the entrance.</span><span class="zh">我实现了场景之间的双向通行，并制作了地牢的地刺机关和动画。玩家如果没把握好通过时机，触发地刺后就会回到入口。</span></p>
-                </div>
-                <div>
-                    <h2><span class="en">Picking up where you left off</span><span class="zh">从中断处继续</span></h2>
-                    <p><span class="en">I updated the inventory interface and added three save slots. Each slot preserves cooking and dungeon progress, so players can resume a half-finished dish or continue exploring.</span><span class="zh">我更新了背包界面，并实现了三个独立的存档位。每个存档都记录烹饪和地牢探索进度，读档后可以接着做完一道菜，或继续探索地牢。</span></p>
-                </div>
-            </section>
         </div>
+        <nav class="project-contents container" aria-label="Project contents"><p class="contents-title"><span class="en">Contents</span><span class="zh">目录</span></p><ol><li><a href="#overview"><span class="en">Project Overview</span><span class="zh">项目概览</span></a></li>
+<li><a href="#contribution"><span class="en">Team &amp; Contribution</span><span class="zh">团队与个人贡献</span></a></li>
+<li><a href="#plates"><span class="en">Three Plates for an Entire Diner</span><span class="zh">整间餐厅，只有三个盘子</span></a></li>
+<li><a href="#grill"><span class="en">Making the Grill Readable</span><span class="zh">让烤架上的进度看得见</span></a></li>
+<li><a href="#design"><span class="en">Design Decisions</span><span class="zh">设计思路</span></a></li>
+<li><a href="#controls"><span class="en">Controls</span><span class="zh">操作方式</span></a></li>
+<li><a href="#technical"><span class="en">Technical Structure</span><span class="zh">技术实现</span></a></li>
+<li><a href="#development"><span class="en">Development Notes</span><span class="zh">开发回顾</span></a></li>
+<li><a href="#credits"><span class="en">Art &amp; Audio Credits</span><span class="zh">美术与音效署名</span></a></li></ol></nav>
+        <section class="section-large" id="overview">
+            <div class="container two-column">
+                <h2><span class="en">Project Overview</span><span class="zh">项目概览</span></h2>
+                <div class="measure">
+                    <p><span class="en">You have seven days to buy your freedom from the Devil. As the chef under contract, you owe him regular payments. Miss the deadline and you’re back in his kitchen for another week.</span><span class="zh">你和魔鬼签下了七天的契约。作为餐厅的厨师，你要按期交钱才能重获自由。一旦错过期限，就得再为魔鬼打工一周。</span></p><p><span class="en">The dungeon supplies your kitchen. Dodge monsters and traps to bring back ingredients, then chop, grill, pan-fry or mix them to fill orders. Time spent gathering food leaves less time to serve it.</span><span class="zh">食材来自地牢。你要避开怪物和陷阱，把食材带回厨房，再按订单切配、烧烤、煎制或混合。多花时间找食材，就意味着留给出餐的时间更少。</span></p><div class="shots"><a href="https://img.itch.zone/aW1hZ2UvNTY4OTIwNS8zNDM4Nzc5Ny5wbmc=/original/yptgF5.png" target="_blank" rel="noopener"><img loading="lazy" src="https://img.itch.zone/aW1hZ2UvNTY4OTIwNS8zNDM4Nzc5Ny5wbmc=/347x500/i7KdLz.png" alt="Devil’s Diner! gameplay 1"></a>
+<a href="https://img.itch.zone/aW1hZ2UvNTY4OTIwNS8zNDM4NzgwOS5wbmc=/original/Tx9i23.png" target="_blank" rel="noopener"><img loading="lazy" src="https://img.itch.zone/aW1hZ2UvNTY4OTIwNS8zNDM4NzgwOS5wbmc=/347x500/lWyax4.png" alt="Devil’s Diner! gameplay 2"></a>
+<a href="https://img.itch.zone/aW1hZ2UvNTY4OTIwNS8zNDM4Nzg0NC5wbmc=/original/HUNTty.png" target="_blank" rel="noopener"><img loading="lazy" src="https://img.itch.zone/aW1hZ2UvNTY4OTIwNS8zNDM4Nzg0NC5wbmc=/347x500/mBuJx2.png" alt="Devil’s Diner! gameplay 3"></a></div><p><span class="en">Select a screenshot to view it at full size on itch.io.</span><span class="zh">点击截图，在 itch.io 查看原图。</span></p>
+                </div>
+            </div>
+        </section>
+        <section class="section-large" id="contribution">
+            <div class="container two-column">
+                <h2><span class="en">Team &amp; Contribution</span><span class="zh">团队与个人贡献</span></h2>
+                <div class="measure">
+                    <p class="lead">Aidan Eggler · Alistair White · Dennis George · Mohamed-dek Mohamed · Joy Li</p><article><h3><span class="en">My kitchen work</span><span class="zh">我负责的厨房玩法</span></h3><p><span class="en">I connected order delivery to the plate inventory and built the dishwashing interaction. I also worked on skewer recipes, the sauce brush, and the pantry display.</span><span class="zh">我把订单交付和餐盘库存连接起来，实现了洗盘交互，也参与了烤串配方、刷酱操作与储藏室界面的开发。</span></p></article>
+                    <article><h3><span class="en">Across scenes</span><span class="zh">跨场景功能</span></h3><p><span class="en">I implemented two-way doors, the animated spike trap and its entrance respawn, and three save slots. I also prepared the browser build.</span><span class="zh">我实现了双向场景门、地刺动画与入口重生逻辑，开发了三槽存档系统，并制作了网页版。</span></p></article>
+                </div>
+            </div>
+        </section>
+        <section class="section-large" id="plates">
+            <div class="container two-column">
+                <h2><span class="en">Three Plates for an Entire Diner</span><span class="zh">整间餐厅，只有三个盘子</span></h2>
+                <div class="measure">
+                    <p><span class="en">Imagine you have just served three orders without washing up. The next skewer is ready, but all three plates are dirty. What should you have done while it was cooking?</span><span class="zh">假设你连续送出了三道菜，一直没洗盘子。下一串肉已经烤好，三个盘子却全脏了。刚才等肉烤熟的时候，你可以先做什么？</span></p><figure><div class="recipe"><img loading="lazy" alt="" src="../images/plate-dirty.png"> → <img loading="lazy" alt="" src="../images/plate-half-clean.png"> → <img loading="lazy" alt="" src="../images/plate-clean.png"></div><figcaption><span class="en">Scrubbing reveals the clean surface in stages. A fully washed plate returns to the clean stack.</span><span class="zh">擦洗时，污渍分阶段消退。洗净的盘子才能回到干净餐盘堆。</span></figcaption></figure><article><h3><span class="en">01 · Take a plate</span><span class="zh">01 · 取盘</span></h3><p><span class="en">Taking a clean plate moves it from the stack into the player’s hands. The same plate now belongs to the dish being prepared.</span><span class="zh">取盘后，干净餐盘堆的数量减少，盘子转到玩家手中，接下来用来盛菜。</span></p></article>
+                    <article><h3><span class="en">02 · Serve the order</span><span class="zh">02 · 交付</span></h3><p><span class="en">Serving clears the dish and adds one dirty plate. The order is complete, but the kitchen has one fewer plate ready for use.</span><span class="zh">上菜后，菜品被交付，脏盘子增加一个。这笔订单完成了，厨房能立即用的盘子也少了一个。</span></p></article>
+                    <article><h3><span class="en">03 · Make room for the next dish</span><span class="zh">03 · 为下一道菜腾出盘子</span></h3><p><span class="en">Drag the sponge across the plate. Washing early gives you a clean plate in reserve. Waiting until the last one is dirty puts washing directly in the way of the next delivery.</span><span class="zh">拖动海绵擦洗盘面。提早洗盘可以给下一道菜留出余量。如果等最后一个盘子也脏了再洗，下一次上菜就只能等。</span></p></article>
+                </div>
+            </div>
+        </section>
+        <section class="section-large" id="grill">
+            <div class="container two-column">
+                <h2><span class="en">Making the Grill Readable</span><span class="zh">让烤架上的进度看得见</span></h2>
+                <div class="measure">
+                    <p><span class="en">The skewer interaction has four stages. Thread the pieces, brush on sauce, move the skewer to the grill, then let it cook. The same mouse button handles different tools as the recipe progresses.</span><span class="zh">烤串分为四步。先把食材穿好，再刷酱、移到烤架上，最后等待烤熟。玩家始终用鼠标左键操作，当前步骤决定了能拿起哪件工具。</span></p><figure><div class="recipe"><img loading="lazy" alt="" src="../images/grill-skewer-plain.png"> → <img loading="lazy" alt="" src="../images/grill-sauce-bowl.png"> → <img loading="lazy" alt="" src="../images/grill-skewer-sauced.png"></div><figcaption><span class="en">Before and after brushing. The coating stays visible when the brush moves away.</span><span class="zh">刷酱前后的烤串。即使移开刷子，酱汁也会留在肉串上。</span></figcaption></figure><p><span class="en">I wanted the food itself to answer a small question when players return to the station. Did I already sauce this skewer? That visual change gives them a place to pick up again.</span><span class="zh">我希望玩家回到烤架前，只看食物就能回答一个问题——这串刚才刷过酱了吗？肉串外观的变化，能让玩家直接判断下一步该做什么。</span></p>
+                </div>
+            </div>
+        </section>
+        <section class="section-large" id="design">
+            <div class="container two-column">
+                <h2><span class="en">Design Decisions</span><span class="zh">设计思路</span></h2>
+                <div class="measure">
+                    <article><h3><span class="en">When should I switch tasks?</span><span class="zh">什么时候换手上的活？</span></h3><p><span class="en">A busy kitchen makes interruptions useful. I kept cutting progress when the player leaves the board, so checking another station costs the trip across the room without undoing the cuts already made.</span><span class="zh">厨房里，经常有值得中途离开的理由。我保留了切菜进度。玩家去看另一处操作台，需要花时间走过去，但回来后不用重切。</span></p></article>
+                    <article><h3><span class="en">What should a mistake cost?</span><span class="zh">失误要付出什么代价？</span></h3><p><span class="en">In the dungeon, I tied a spike hit to a return to the entrance. A missed crossing costs distance. In the kitchen, leaving a station is a planning choice, so I preserved the work there.</span><span class="zh">我把地刺受击和入口重生连在一起。没把握好时机，就要重新走一段路。厨房里主动离开操作台则是调度的一部分，因此之前的劳动会保留下来。</span></p></article>
+                </div>
+            </div>
+        </section>
+        <section class="section-large" id="controls">
+            <div class="container two-column">
+                <h2><span class="en">Controls</span><span class="zh">操作方式</span></h2>
+                <div class="measure">
+                    <article><h3><span class="en">E · Pick up a plate</span><span class="zh">E · 取盘</span></h3><p><span class="en">Stand within reach of the plate stack and press E to take an available plate.</span><span class="zh">靠近盘子堆，按 E 取走可用的盘子。</span></p></article>
+                    <article><h3><span class="en">Left mouse button · Cook and clean</span><span class="zh">鼠标左键 · 烹饪与清洗</span></h3><p><span class="en">Click and drag at the grill to handle food and tools. At the sink, hold the left button and move the sponge across the dirty plate.</span><span class="zh">在烤架前点击、拖动食材和工具。在水槽边，按住左键拖动海绵擦洗脏盘子。</span></p></article>
+                </div>
+            </div>
+        </section>
+        <section class="section-large" id="technical">
+            <div class="container two-column">
+                <h2><span class="en">Technical Structure</span><span class="zh">技术实现</span></h2>
+                <div class="measure">
+                    <article><h3><span class="en">KitchenPlateInventory</span><span class="zh">KitchenPlateInventory 餐盘库存</span></h3><p><span class="en">The kitchen tracks clean, carried, plated and dirty plates. A delivery only succeeds when a dish is present. Clearing the dish in the same operation prevents a second delivery from creating another dirty plate.</span><span class="zh">系统分别记录干净、携带中、已装菜和脏污的餐盘。只有盘中有菜时才能交付。交付时同步清空菜品，避免重复操作凭空增加脏盘子。</span></p></article>
+                    <article><h3><span class="en">SkewerGrill</span><span class="zh">SkewerGrill 烤串流程</span></h3><p><span class="en">Each stage handles its own input. Mouse presses select an object, while holding the button continues a drag. Once cooking begins, the cooking step runs without further dragging.</span><span class="zh">不同阶段分别处理输入。按下鼠标选中物件，持续按住则拖动。进入加热阶段后，烹饪逻辑自行运行，玩家无需一直拖着肉串。</span></p></article>
+                    <article><h3><span class="en">GameSaveManager</span><span class="zh">GameSaveManager 存档管理</span></h3><p><span class="en">Each slot stores a JSON snapshot. After the saved scene loads, the manager restores the order, pantry, plates, cutting and washing progress, along with player health and dungeon state.</span><span class="zh">每个存档位用 JSON 记录游戏状态。对应场景加载后，管理器恢复订单、储藏室、盘子、切菜与洗盘进度，以及玩家生命值和地牢状态。</span></p></article>
+                </div>
+            </div>
+        </section>
+        <section class="section-large" id="development">
+            <div class="container two-column">
+                <h2><span class="en">Development Notes</span><span class="zh">开发回顾</span></h2>
+                <div class="measure">
+                    <article><h3><span class="en">01 · Connect the rooms</span><span class="zh">01 · 连通场景</span></h3><p><span class="en">I started with two-way doors and a delivery prototype so I could follow an order across rooms.</span><span class="zh">我先做了双向场景门和交付原型，让一笔订单可以跨房间流转。</span></p></article>
+                    <article><h3><span class="en">02 · Connect the stations</span><span class="zh">02 · 串联操作台</span></h3><p><span class="en">I added persistent cutting progress, washing and plate handling, then refined the grill recipes and brush feedback.</span><span class="zh">接着我加入切菜进度保留、洗盘与餐盘流转，再细化烤架配方和刷酱反馈。</span></p></article>
+                    <article><h3><span class="en">03 · Resume a shift</span><span class="zh">03 · 接着上次的进度营业</span></h3><p><span class="en">Resuming a shift requires the stations to agree. Restoring an order alone is insufficient if the plate carrying it has disappeared. This shaped what I included in each save.</span><span class="zh">恢复营业时，需要让各个操作台的状态对得上。如果订单还在，装着菜的盘子却消失了，玩家仍然无法继续。这也是我决定存档需要记录哪些内容的依据。</span></p></article>
+                </div>
+            </div>
+        </section>
+        <section class="section-large" id="credits">
+            <div class="container two-column">
+                <h2><span class="en">Art &amp; Audio Credits</span><span class="zh">美术与音效署名</span></h2>
+                <div class="measure">
+                    <p><span class="en">The cover and kitchen sprites are from our project. Gameplay screenshots come from our itch.io release.</span><span class="zh">封面与厨房素材来自项目文件，实机截图来自团队的 itch.io 发布页。</span></p><p><a class="text-link" target="_blank" rel="noopener" href="https://freesound.org/s/788790/">TELEPHONE HANG OFF, DIAL, HUNG UP · Tormy</a><br><a class="text-link" target="_blank" rel="noopener" href="https://freesound.org/s/835916/">MAGPoof-Samsung Galaxy Smartphone, CU_Fire_Nicholas Judy_TDC · designerschoice</a><br><a class="text-link" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><a class="text-link" href="../otherproject/">← <span class="en">Other project</span><span class="zh">其他项目</span></a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">

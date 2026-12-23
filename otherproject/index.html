@@ -6,14 +6,8 @@
     <title>Other project | Joy Li</title>
     <link rel="stylesheet" href="../style.css?v=20261101-zelda-cover">
     <style>
-        .diner-cover {
-            display: grid;
-            place-items: center; align-content: center;
-            background: #400 url("../images/diner-menu.png") center / cover;
-            color: #ffe5ba;
-            font: italic bold clamp(28px, 5vw, 64px) Georgia, serif;
-        }
-        .diner-cover img { width: 23%; height: auto; image-rendering: pixelated; }
+        .diner-cover { background: #400 url("../images/diner-menu.png") center / cover; aspect-ratio: 16/9; overflow: hidden; }
+        .diner-cover img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
     </style>
 </head>
 <body>
@@ -51,13 +45,13 @@
                         <span class="text-link"><span class="en">View Project →</span><span class="zh">查看项目 →</span></span>
                     </div>
                 </a>
-                <a class="project-card" href="https://joycceeii.github.io/dingey-doubtful-date-night-in-double-december-at-dangerous-devils-diner/" target="_blank" rel="noopener">
-                    <div class="home-cover diner-cover" aria-hidden="true"><img src="../images/diner-logo.png" alt="">Devil’s Diner!</div>
+                <a class="project-card" href="../devils-diner/">
+                    <div class="home-cover diner-cover" aria-hidden="true"><img src="../images/diner-cover.png" alt=""></div>
                     <div class="project-card-body">
                         <p class="project-kind"><span class="en">Team Course Project · Unity · WebGL</span><span class="zh">团队课程项目 · Unity · WebGL</span></p>
                         <h2>Devil’s Diner!</h2>
-                        <p><span class="en">Explore the dungeon, then head back to the kitchen to grill skewers and serve orders. I worked on grilling, the inventory interface, and three save slots that let players resume mid-recipe or mid-dungeon.</span><span class="zh">探索地牢后，回到厨房烤串、装盘，为顾客上菜。我参与了烧烤玩法和背包界面的开发，还实现了三槽存档，玩家可以从上次做菜或探索地牢的地方继续。</span></p>
-                        <span class="text-link"><span class="en">Play online with keyboard and mouse ↗</span><span class="zh">在线试玩（需键鼠）↗</span></span>
+                        <p><span class="en">Explore the dungeon, then head back to the kitchen to grill skewers and serve orders.</span><span class="zh">探索地牢后，回到厨房烤串、装盘，为顾客上菜。</span></p>
+                        <span class="text-link"><span class="en">View Project →</span><span class="zh">查看项目 →</span></span>
                     </div>
                 </a>
             </div>
